@@ -6,14 +6,14 @@ A powerful, flexible HTTP client library for Ballerina inspired by the popular D
 
 RestClientX provides a clean, intuitive API for making HTTP requests in Ballerina with support for:
 
-- ✅ **Simple HTTP Methods** - GET, POST, PUT, DELETE
-- ✅ **Client Configuration** - Base URL, default headers, timeout
-- ✅ **Interceptors** - onRequest, onResponse, onError hooks
-- ✅ **Built-in Interceptors** - LogInterceptor, AuthInterceptor
-- ✅ **Automatic JSON Handling** - Encode requests, decode responses
-- ✅ **Typed Responses** - Parse JSON to Ballerina records
-- ✅ **Cancel Tokens** - Cancel in-flight requests
-- ✅ **Error Handling** - Network, response, and decode errors
+-  **Simple HTTP Methods** - GET, POST, PUT, DELETE
+-  **Client Configuration** - Base URL, default headers, timeout
+-  **Interceptors** - onRequest, onResponse, onError hooks
+-  **Built-in Interceptors** - LogInterceptor, AuthInterceptor
+-  **Automatic JSON Handling** - Encode requests, decode responses
+-  **Typed Responses** - Parse JSON to Ballerina records
+-  **Cancel Tokens** - Cancel in-flight requests
+-  **Error Handling** - Network, response, and decode errors
 
 ## Quick Start
 
