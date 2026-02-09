@@ -1,0 +1,33 @@
+[package]
+org = "pasanabeysekara"
+name = "restclientx"
+version = "0.1.0"
+distribution = "2201.10.2"
+license = ["MIT"]
+authors = ["Pasan Abeysekara"]
+keywords = ["http", "client", "rest", "dio", "api"]
+repository = "https://github.com/PasanAbeysekara/Ballerina-DIO"
+export = ["restclientx"]
+
+[build-options]
+observabilityIncluded = true
+
+[[dependency]]
+org = "ballerina"
+name = "http"
+version = "2.12.2"
+
+[[dependency]]
+org = "ballerina"
+name = "io"
+version = "1.7.1"
+
+[[dependency]]
+org = "ballerina"
+name = "log"
+version = "2.10.0"
+
+[[dependency]]
+org = "ballerina"
+name = "time"
+version = "2.5.0"
