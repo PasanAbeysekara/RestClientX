@@ -1,0 +1,27 @@
+# Ballerina
+target/
+Config.toml
+Dependencies.toml
+*.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.jar
+*.zip
+*.bala
+
+# Logs
+*.log
+
+# Temporary files
+/tmp/
